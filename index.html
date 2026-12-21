@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tahmin">
+<meta name="theme-color" content="#0a0c1e">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<title>Tahmin</title>
+<style>
+:root{
+  --txt:#f4f6ff; --txt2:rgba(235,240,255,.68); --txt3:rgba(235,240,255,.45);
+  --long:#34e3a0; --short:#ff5d7a; --notr:#b9c2e0; --uyari:#ffc95c;
+  --cam:linear-gradient(140deg,rgba(255,255,255,.16),rgba(255,255,255,.05) 55%,rgba(255,255,255,.09));
+  --kenar:rgba(255,255,255,.22);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;min-height:100%;background:#070816;color:var(--txt);
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased}
+body{padding:calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 30px)}
+/* arka plan: renkli lekeler, camın arkasında bulanık görünür */
+.zemin{position:fixed;inset:0;z-index:-1;overflow:hidden;background:radial-gradient(120% 80% at 50% 0%,#151a3d 0%,#070816 70%)}
+.leke{position:absolute;border-radius:50%;filter:blur(60px);opacity:.75;animation:yuz 22s ease-in-out infinite alternate}
+.l1{width:340px;height:340px;background:#5b46ff;top:-80px;left:-90px}
+.l2{width:300px;height:300px;background:#12b8d6;top:260px;right:-110px;animation-duration:27s}
+.l3{width:260px;height:260px;background:#d23ad8;bottom:-60px;left:-40px;animation-duration:31s;opacity:.5}
+.l4{width:200px;height:200px;background:#1fd99a;top:620px;left:40%;animation-duration:35s;opacity:.35}
+@keyframes yuz{to{transform:translate(40px,60px) scale(1.15)}}
+.kap{max-width:520px;margin:0 auto}
+.cam{position:relative;background:var(--cam);border:1px solid var(--kenar);border-radius:28px;
+  -webkit-backdrop-filter:blur(28px) saturate(180%);backdrop-filter:blur(28px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 0 rgba(255,255,255,.06),0 14px 40px rgba(0,0,0,.35);
+  padding:18px;margin-bottom:14px;overflow:hidden}
+.cam::before{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:radial-gradient(120% 60% at 10% -10%,rgba(255,255,255,.22),transparent 55%)}
+.ust{display:flex;justify-content:space-between;align-items:flex-end;margin:6px 4px 14px}
+.ust h1{font-size:34px;font-weight:700;letter-spacing:-.5px;margin:0}
+.ust .alt{color:var(--txt2);font-size:13px;text-align:right;line-height:1.4}
+.fiyat{font-size:30px;font-weight:650;letter-spacing:-.4px}
+.seg{display:flex;padding:4px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid var(--kenar);
+  -webkit-backdrop-filter:blur(24px);backdrop-filter:blur(24px);margin-bottom:14px}
+.seg button{flex:1;border:0;background:transparent;color:var(--txt2);font-weight:600;font-size:16px;font-family:inherit;padding:10px 0;border-radius:999px;transition:.25s}
+.seg button.secili{background:linear-gradient(180deg,rgba(255,255,255,.34),rgba(255,255,255,.14));color:#fff;
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 4px 14px rgba(0,0,0,.25)}
+.butonlar{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px}
+.btn{position:relative;border:1px solid rgba(255,255,255,.28);border-radius:24px;padding:16px 0 14px;color:#fff;font-family:inherit;
+  background:linear-gradient(160deg,rgba(255,255,255,.22),rgba(255,255,255,.06));
+  -webkit-backdrop-filter:blur(24px) saturate(180%);backdrop-filter:blur(24px) saturate(180%);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.55),0 8px 24px rgba(0,0,0,.3);transition:transform .15s,background .25s}
+.btn b{display:block;font-size:26px;font-weight:700}
+.btn span{font-size:12px;color:var(--txt2)}
+.btn:active{transform:scale(.95)}
+.btn.aktif{background:linear-gradient(160deg,rgba(120,140,255,.5),rgba(80,200,255,.18));border-color:rgba(170,190,255,.7)}
+.etiket{font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--txt3);margin-bottom:10px}
+.sonuc{text-align:center;padding:22px 18px}
+.karar{font-size:46px;font-weight:800;letter-spacing:1px;margin:4px 0}
+.karar.long{color:var(--long);text-shadow:0 0 30px rgba(52,227,160,.45)}
+.karar.short{color:var(--short);text-shadow:0 0 30px rgba(255,93,122,.45)}
+.karar.notr{color:var(--notr)}
+.kucuk{color:var(--txt2);font-size:14px;line-height:1.5}
+.cok-kucuk{color:var(--txt3);font-size:12px;line-height:1.5}
+.cubuk{height:14px;border-radius:99px;background:rgba(255,255,255,.1);overflow:hidden;margin:10px 0 6px;
+  box-shadow:inset 0 1px 2px rgba(0,0,0,.4)}
+.cubuk i{display:block;height:100%;border-radius:99px;width:0;transition:width .6s cubic-bezier(.2,.8,.2,1)}
+.uyari{margin-top:12px;padding:12px 14px;border-radius:18px;font-weight:650;font-size:15px}
+.uyari.long{background:rgba(52,227,160,.16);border:1px solid rgba(52,227,160,.5);color:var(--long)}
+.uyari.short{background:rgba(255,93,122,.16);border:1px solid rgba(255,93,122,.5);color:var(--short)}
+.oy{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid rgba(255,255,255,.08)}
+.oy:first-of-type{border-top:0}
+.oy .ad{font-weight:600;font-size:15px}
+.oy .ac{color:var(--txt2);font-size:13px;margin-top:2px}
+.oy .orta{flex:1;min-width:0}
+.cip{min-width:44px;text-align:center;font-weight:700;font-size:14px;padding:6px 8px;border-radius:999px;border:1px solid}
+.cip.p{color:var(--long);border-color:rgba(52,227,160,.5);background:rgba(52,227,160,.12)}
+.cip.n{color:var(--short);border-color:rgba(255,93,122,.5);background:rgba(255,93,122,.12)}
+.cip.z{color:var(--notr);border-color:rgba(185,194,224,.3);background:rgba(185,194,224,.08)}
+.cip.yok{color:var(--txt3);border-color:rgba(255,255,255,.12);background:transparent;font-weight:500;font-size:12px}
+.haber{display:block;padding:10px 0;border-top:1px solid rgba(255,255,255,.08);color:var(--txt);text-decoration:none;font-size:14px;line-height:1.4}
+.haber:first-of-type{border-top:0}
+.haber small{display:block;color:var(--txt3);font-size:12px;margin-top:3px}
+mark{background:rgba(255,93,122,.25);color:#ffb3c1;border-radius:6px;padding:0 3px}
+mark.sari{background:rgba(255,201,92,.2);color:#ffe0a3}
+.kaynak{display:inline-block;margin:3px 4px 3px 0;padding:5px 10px;border-radius:999px;font-size:12px;border:1px solid rgba(255,255,255,.15)}
+.kaynak.ok{color:var(--long);border-color:rgba(52,227,160,.4)}
+.kaynak.hata{color:var(--short);border-color:rgba(255,93,122,.4)}
+.mini{border:1px solid rgba(255,255,255,.25);background:rgba(255,255,255,.1);color:#fff;border-radius:999px;padding:7px 14px;font-weight:600;font-size:13px;font-family:inherit}
+.satir{display:flex;justify-content:space-between;align-items:center}
+.yukleniyor{animation:nabiz 1.1s ease-in-out infinite}
+@keyframes nabiz{50%{opacity:.45}}
+.gizli{display:none}
+</style>
+</head>
+<body>
+<div class="zemin"><div class="leke l1"></div><div class="leke l2"></div><div class="leke l3"></div><div class="leke l4"></div></div>
+<div class="kap">
+
+  <div class="ust">
+    <div><h1>Tahmin</h1><div class="fiyat" id="fiyat">–</div></div>
+    <div class="alt" id="ustBilgi">Bir süre seç</div>
+  </div>
+
+  <div class="seg" id="seg">
+    <button data-coin="BTC" class="secili">BTC</button>
+    <button data-coin="ETH">ETH</button>
+  </div>
+
+  <div class="butonlar">
+    <button class="btn" data-h="10"><b>10</b><span>dakika</span></button>
+    <button class="btn" data-h="30"><b>30</b><span>dakika</span></button>
+    <button class="btn" data-h="60"><b>60</b><span>dakika</span></button>
+  </div>
+
+  <div class="cam sonuc" id="sonucKart">
+    <div class="etiket" id="sonucBaslik">Oylama tahmini</div>
+    <div class="karar notr" id="karar">—</div>
+    <div class="kucuk" id="kararAlt">10, 30 veya 60 dakikaya bas. Canlı veri çekilir ve hesap telefonunda yapılır.</div>
+  </div>
+
+  <div class="cam">
+    <div class="satir"><div class="etiket" style="margin:0">Kırılıma yakınlık (botun kuralı)</div>
+      <button class="mini" id="kirYenile">Yenile</button></div>
+    <div class="cubuk"><i id="kirCubuk"></i></div>
+    <div class="kucuk" id="kirYazi">Henüz hesaplanmadı.</div>
+    <div class="cok-kucuk" id="kirDetay"></div>
+    <div id="kirUyari"></div>
+  </div>
+
+  <div class="cam">
+    <div class="etiket">Oylar</div>
+    <div id="oylar" class="kucuk">Bir süre seçince her oy burada görünür.</div>
+  </div>
+
+  <div class="cam">
+    <div class="satir"><div class="etiket" style="margin:0">Haberler</div>
+      <button class="mini" id="haberYenile">Yenile</button></div>
+    <div class="cok-kucuk" style="margin:6px 0 4px">Kırmızı: hack, SEC, ETF, likidasyon gibi kelimeler. Haberler yön tahmini için kullanılmaz.</div>
+    <div id="haberler" class="kucuk">Yükleniyor…</div>
+  </div>
+
+  <div class="cam">
+    <div class="etiket">Veri kaynakları</div>
+    <div id="kaynaklar" class="cok-kucuk">Henüz istek yapılmadı.</div>
+  </div>
+
+  <div class="cam">
+    <div class="etiket">Dürüst not</div>
+    <div class="cok-kucuk">
+      10/30/60 dakikalık oylama tahmini geçmiş testlerde yazı-tura civarında çıktı (canlı kayıtta %44, 7 coin testinde %45–51).
+      MEXC'de kâr için en az %54–56 isabet gerekiyor. Test edilmiş tek kural "Kırılıma yakınlık" kartındaki sert hareket + RSI tersine dönüş kuralı
+      (geçmiş testte ~%69, ama az örnekle). Oylamayı tek başına işlem sebebi yapma.
+      Hesap Binance, Coinbase, OKX ya da Kraken verisiyle yapılır; bot Coinbase kullandığı için sayılar bottan biraz farklı olabilir.
+    </div>
+  </div>
+</div>
+
+<script>
+"use strict";
+// ---------- ayarlar ----------
+const K = 2.5, RSI_E = 15, SAAT = 48;              // botla aynı kural (sinyal.py)
+const SEMBOL = {
+  BTC:{binance:"BTCUSDT", coinbase:"BTC-USD", okx:"BTC-USDT", okxSwap:"BTC-USDT-SWAP", kraken:"XBTUSD", bybit:"BTCUSDT"},
+  ETH:{binance:"ETHUSDT", coinbase:"ETH-USD", okx:"ETH-USDT", okxSwap:"ETH-USDT-SWAP", kraken:"ETHUSD", bybit:"ETHUSDT"}
+};
+const BINANCE = ["https://data-api.binance.vision","https://api.binance.com","https://api1.binance.com"];
+let coin = "BTC", sonH = null, calisiyor = false;
+const kaynakDurum = {};   // "Mumlar: Binance" -> true/false
+const onbellek = {};      // coin -> {zaman, kaynak, mumlar}
+
+// ---------- yardımcılar ----------
+const $ = id => document.getElementById(id);
+const bekle = ms => new Promise(r => setTimeout(r, ms));
+function kacis(s){return String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+async function al(url, ms=9000){
+  const ctl = new AbortController(); const t = setTimeout(()=>ctl.abort(), ms);
+  try{
+    const r = await fetch(url,{signal:ctl.signal,cache:"no-store"});
+    if(!r.ok) throw new Error("HTTP "+r.status);
+    return await r.json();
+  } finally { clearTimeout(t); }
+}
+function isaretle(grup, ad, ok){ kaynakDurum[grup+": "+ad] = ok; kaynakCiz(); }
+function kaynakCiz(){
+  const k = Object.entries(kaynakDurum);
+  if(!k.length) return;
+  $("kaynaklar").innerHTML = k.map(([a,ok])=>`<span class="kaynak ${ok?"ok":"hata"}">${ok?"✓":"✗"} ${kacis(a)}</span>`).join("")
+    + `<div style="margin-top:8px">✗ olan kaynak VPN ülkesi yüzünden kapalı olabilir. Sayfa sıradaki kaynağa otomatik geçer.</div>`;
+}
+const saatYaz = sn => new Date(sn*1000).toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit"});
+const fmt = (x,d) => x.toLocaleString("tr-TR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const fiyatFmt = x => fmt(x, x > 5000 ? 0 : 2);
+
+// ---------- 1 dk mumlar: {t(sn), o,h,l,c,v, tb(alıcı hacmi veya null)} ----------
+async function mumBinance(c, adet){
+  const s = SEMBOL[c].binance;
+  for(const host of BINANCE){
+    try{
+      let out = [], bitis = null;
+      while(out.length < adet){
+        let u = `${host}/api/v3/klines?symbol=${s}&interval=1m&limit=1000` + (bitis ? `&endTime=${bitis}` : "");
+        const d = await al(u);
+        if(!Array.isArray(d) || !d.length) break;
+        out = d.map(k=>({t:k[0]/1000,o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[5],tb:+k[9]})).concat(out);
+        bitis = d[0][0] - 1;
+        if(d.length < 1000) break;
+      }
+      if(out.length) return out;
+    }catch(e){}
+  }
+  throw new Error("Binance yok");
+}
+async function mumCoinbase(c, adet){
+  const u0 = SEMBOL[c].coinbase, son = Math.floor(Date.now()/60000)*60;
+  let out = {}, bitis = son;
+  for(let p=0; p<Math.ceil(adet/300) && p<10; p++){
+    const bas = bitis - 300*60;
+    const d = await al(`https://api.exchange.coinbase.com/products/${u0}/candles?granularity=60&start=${bas}&end=${bitis-60}`);
+    if(!Array.isArray(d)) throw new Error("Coinbase biçim");
+    for(const [t,lo,hi,op,cl,v] of d) out[t] = {t,o:op,h:hi,l:lo,c:cl,v,tb:null};
+    bitis = bas; await bekle(150);
+  }
+  return Object.values(out).sort((a,b)=>a.t-b.t);
+}
+async function mumOkx(c, adet){
+  const id = SEMBOL[c].okx; let out = [], after = "";
+  for(let p=0; p<5 && out.length<adet; p++){
+    const d = await al(`https://www.okx.com/api/v5/market/candles?instId=${id}&bar=1m&limit=300${after?"&after="+after:""}`);
+    if(!d || d.code!=="0" || !d.data.length) break;
+    out = d.data.map(k=>({t:+k[0]/1000,o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[5],tb:null})).reverse().concat(out);
+    after = d.data[d.data.length-1][0];
+  }
+  if(!out.length) throw new Error("OKX yok");
+  return out;
+}
+async function mumKraken(c){
+  const d = await al(`https://api.kraken.com/0/public/OHLC?pair=${SEMBOL[c].kraken}&interval=1`);
+  if(!d || (d.error && d.error.length)) throw new Error("Kraken hata");
+  const key = Object.keys(d.result).find(k=>k!=="last");
+  return d.result[key].map(k=>({t:+k[0],o:+k[1],h:+k[2],l:+k[3],c:+k[4],v:+k[6],tb:null}));
+}
+async function mumlar(c){
+  const o = onbellek[c];
+  if(o && Date.now()-o.zaman < 20000) return o;
+  const adet = SAAT*60 + 40;
+  const sira = [["Binance",()=>mumBinance(c,adet)],["Coinbase",()=>mumCoinbase(c,adet)],["OKX",()=>mumOkx(c,adet)],["Kraken",()=>mumKraken(c)]];
+  for(const [ad,f] of sira){
+    try{
+      let m = await f();
+      const simdi = Math.floor(Date.now()/60000)*60;
+      m = m.filter(x=>x.t < simdi && isFinite(x.c));       // kapanmamış mumu at
+      const tekil = []; let onceki = -1;
+      for(const x of m){ if(x.t!==onceki) tekil.push(x); onceki = x.t; }
+      if(tekil.length < 300) throw new Error("az mum");
+      isaretle("Mumlar", ad, true);
+      return onbellek[c] = {zaman:Date.now(), kaynak:ad, mumlar:tekil.slice(-adet)};
+    }catch(e){ isaretle("Mumlar", ad, false); }
+  }
+  throw new Error("mum");
+}
+async function sonMumlar(c){   // kardeş coin için kısa liste
+  const o = onbellek[c];
+  if(o && Date.now()-o.zaman < 60000) return o.mumlar.slice(-30);
+  const sira = [
+    async()=>{ for(const h of BINANCE){ try{ const d=await al(`${h}/api/v3/klines?symbol=${SEMBOL[c].binance}&interval=1m&limit=30`);
+      return d.map(k=>({t:k[0]/1000,c:+k[4]})); }catch(e){} } throw 0; },
+    async()=>{ const d=await al(`https://api.exchange.coinbase.com/products/${SEMBOL[c].coinbase}/candles?granularity=60`);
+      return d.map(k=>({t:k[0],c:k[4]})).sort((a,b)=>a.t-b.t).slice(-30); },
+    async()=>{ const d=await al(`https://www.okx.com/api/v5/market/candles?instId=${SEMBOL[c].okx}&bar=1m&limit=30`);
+      return d.data.map(k=>({t:+k[0]/1000,c:+k[4]})).reverse(); },
+    async()=>(await mumKraken(c)).slice(-30)
+  ];
+  for(const f of sira){ try{ const m = await f(); const s=Math.floor(Date.now()/60000)*60; return m.filter(x=>x.t<s); }catch(e){} }
+  return null;
+}
+
+// ---------- emir defteri, fonlama, haber ----------
+async function defter(c){
+  const sira = [
+    ["Binance", async()=>{ for(const h of BINANCE){ try{ const d=await al(`${h}/api/v3/depth?symbol=${SEMBOL[c].binance}&limit=20`);
+        return [d.bids,d.asks]; }catch(e){} } throw 0; }],
+    ["OKX", async()=>{ const d=await al(`https://www.okx.com/api/v5/market/books?instId=${SEMBOL[c].okxSwap}&sz=20`);
+        if(d.code!=="0") throw 0; return [d.data[0].bids,d.data[0].asks]; }],
+    ["Coinbase", async()=>{ const d=await al(`https://api.exchange.coinbase.com/products/${SEMBOL[c].coinbase}/book?level=2`);
+        return [d.bids.slice(0,20),d.asks.slice(0,20)]; }],
+    ["Kraken", async()=>{ const d=await al(`https://api.kraken.com/0/public/Depth?pair=${SEMBOL[c].kraken}&count=20`);
+        const k=Object.keys(d.result)[0]; return [d.result[k].bids,d.result[k].asks]; }]
+  ];
+  for(const [ad,f] of sira){
+    try{ const [b,a] = await f();
+      const sb=b.slice(0,20).reduce((s,x)=>s+ +x[1],0), sa=a.slice(0,20).reduce((s,x)=>s+ +x[1],0);
+      if(!(sb+sa>0)) throw 0;
+      isaretle("Emir defteri", ad, true); return {pay: sb/(sb+sa), kaynak:ad};
+    }catch(e){ isaretle("Emir defteri", ad, false); }
+  }
+  return null;
+}
+async function fonlama(c){
+  const sira = [
+    ["OKX", async()=>{ const d=await al(`https://www.okx.com/api/v5/public/funding-rate?instId=${SEMBOL[c].okxSwap}`);
+        if(d.code!=="0") throw 0; return +d.data[0].fundingRate; }],
+    ["Binance", async()=>{ const d=await al(`https://fapi.binance.com/fapi/v1/premiumIndex?symbol=${SEMBOL[c].binance}`);
+        return +d.lastFundingRate; }],
+    ["Bybit", async()=>{ const d=await al(`https://api.bybit.com/v5/market/tickers?category=linear&symbol=${SEMBOL[c].bybit}`);
+        return +d.result.list[0].fundingRate; }]
+  ];
+  for(const [ad,f] of sira){
+    try{ const r = await f(); if(!isFinite(r)) throw 0; isaretle("Fonlama", ad, true); return {oran:r, kaynak:ad}; }
+    catch(e){ isaretle("Fonlama", ad, false); }
+  }
+  return null;
+}
+const KIRMIZI = /\b(hack(ed|s|er)?|exploit\w*|SEC|ETFs?|liquidat\w*|lawsuit|sued|ban(s|ned)?|crash\w*|stolen|drain\w*|bankrupt\w*|insolven\w*|delist\w*|fraud|arrest\w*|sanction\w*)\b/gi;
+const SARI = /\b(Fed|FOMC|CPI|inflation|rate (cut|hike)s?|Powell|tariffs?|whales?|outflows?|inflows?|approv\w*|halt\w*|outage|BlackRock|MicroStrategy|Strategy|Trump)\b/gi;
+function vurgula(baslik){
+  return kacis(baslik).replace(KIRMIZI, m=>`<mark>${m}</mark>`).replace(SARI, m=>`<mark class="sari">${m}</mark>`);
+}
+async function haberler(){
+  $("haberler").innerHTML = `<span class="yukleniyor">Yükleniyor…</span>`;
+  const sira = [
+    ["CryptoCompare", async()=>{ const d=await al("https://min-api.cryptocompare.com/data/v2/news/?lang=EN");
+        if(!Array.isArray(d.Data) || !d.Data.length) throw 0;
+        return d.Data.map(x=>({b:x.title,u:x.url,t:x.published_on,k:(x.source_info&&x.source_info.name)||x.source})); }],
+    ["CoinDesk", async()=>{ const d=await al("https://data-api.coindesk.com/news/v1/article/list?lang=EN&limit=20");
+        if(!Array.isArray(d.Data) || !d.Data.length) throw 0;
+        return d.Data.map(x=>({b:x.TITLE,u:x.URL,t:x.PUBLISHED_ON,k:(x.SOURCE_DATA&&x.SOURCE_DATA.NAME)||"CoinDesk"})); }],
+    ["Cointelegraph", async()=>{ const d=await al("https://api.rss2json.com/v1/api.json?rss_url="+encodeURIComponent("https://cointelegraph.com/rss"));
+        if(d.status!=="ok") throw 0;
+        return d.items.map(x=>({b:x.title,u:x.link,t:Date.parse(x.pubDate.replace(" ","T")+"Z")/1000,k:"Cointelegraph"})); }]
+  ];
+  for(const [ad,f] of sira){
+    try{
+      const l = (await f()).filter(x=>x.b).slice(0,15);
+      isaretle("Haber", ad, true);
+      $("haberler").innerHTML = l.map(x=>{
+        const link = /^https:\/\//.test(x.u||"") ? x.u : null;
+        const ic = `${vurgula(x.b)}<small>${kacis(x.k||ad)}${isFinite(x.t)?" · "+saatYaz(x.t):""}</small>`;
+        return link ? `<a class="haber" href="${kacis(link)}" target="_blank" rel="noopener noreferrer">${ic}</a>` : `<div class="haber">${ic}</div>`;
+      }).join("");
+      return;
+    }catch(e){ isaretle("Haber", ad, false); }
+  }
+  $("haberler").textContent = "Haber kaynaklarının hiçbiri cevap vermedi. VPN'i değiştirip Yenile'ye bas.";
+}
+
+// ---------- hesap ----------
+function ema(dizi, n){ const k=2/(n+1); let e=dizi[0]; for(let i=1;i<dizi.length;i++) e=dizi[i]*k+e*(1-k); return e; }
+function topla(m, dk){  // 1 dk mumlardan dk'lık tamamlanmış barlar
+  const out = [], son = m[m.length-1].t + 60; let cur = null;
+  for(const x of m){
+    const b = Math.floor(x.t/(dk*60))*dk*60;
+    if(!cur || cur.t!==b){ if(cur) out.push(cur); cur={t:b,o:x.o,h:x.h,l:x.l,c:x.c,v:x.v}; }
+    else { cur.h=Math.max(cur.h,x.h); cur.l=Math.min(cur.l,x.l); cur.c=x.c; cur.v+=x.v; }
+  }
+  if(cur && cur.t + dk*60 <= son) out.push(cur);
+  return out;
+}
+function rsiWilder(kap, n=14){
+  if(kap.length < n+1) return null;
+  let g=0,l=0;
+  for(let i=1;i<=n;i++){ const d=kap[i]-kap[i-1]; if(d>0) g+=d; else l-=d; }
+  g/=n; l/=n;
+  for(let i=n+1;i<kap.length;i++){ const d=kap[i]-kap[i-1]; g=(g*(n-1)+Math.max(d,0))/n; l=(l*(n-1)+Math.max(-d,0))/n; }
+  return l===0 ? 100 : 100-100/(1+g/l);
+}
+// sinyal.py'deki hesapla() ile aynı
+function kirilim(px){
+  const i = px.length-1, N = Math.min(SAAT*60, i-4);
+  const r5 = j => (px[j]-px[j-5])/px[j-5]*100;
+  let ss=0; for(let j=i-N+1;j<=i;j++) ss += r5(j)**2;
+  const s5 = Math.sqrt(ss/N);
+  const z15 = (px[i]-px[i-15])/px[i-15]*100/(s5*Math.sqrt(3));
+  const z30 = (px[i]-px[i-30])/px[i-30]*100/(s5*Math.sqrt(6));
+  const best = Math.abs(z30) > Math.abs(z15) ? z30 : z15;
+  let g=0,l=0; for(let k=0;k<14;k++){ const r=r5(i-5*k); g+=Math.max(r,0); l+=Math.max(-r,0); }
+  const rsi = l===0 ? 100 : 100-100/(1+g/l);
+  return {best,z15,z30,rsi,s5,N};
+}
+function oyla(m, h, kardes, df, fn, c){
+  const px = m.map(x=>x.c), n = px.length, son = px[n-1];
+  // 1 dk getiri oynaklığı (son 24 saat)
+  let ss=0, say=0; for(let j=Math.max(1,n-1440); j<n; j++){ const r=Math.log(px[j]/px[j-1]); ss+=r*r; say++; }
+  const s1 = Math.sqrt(ss/say);
+  const oylar = [];
+  const ekle = (ad, deger, ac) => oylar.push({ad, deger, ac});
+  const yuzde = x => (x>=0?"+":"") + fmt(x*100,2) + "%";
+
+  // 1) Momentum (seçilen süre)
+  const ret = son/px[n-1-h]-1, olu = 0.25*s1*Math.sqrt(h);
+  ekle(`Momentum (${h} dk)`, ret>olu?1:ret<-olu?-1:0, `Son ${h} dk ${yuzde(ret)}`);
+  // 2) Kısa mum 5/15
+  const r5=son/px[n-6]-1, r15=son/px[n-16]-1;
+  ekle("Kısa mum (5 ve 15 dk)", r5>0&&r15>0?1:r5<0&&r15<0?-1:0, `5 dk ${yuzde(r5)}, 15 dk ${yuzde(r15)}`);
+  // 3) Trend: 15 dk EMA21
+  const b15 = topla(m,15), e21 = ema(b15.slice(-80).map(x=>x.c),21);
+  ekle("Trend (15 dk EMA21)", son>e21?1:son<e21?-1:0, `Fiyat EMA21'in ${son>e21?"üstünde":"altında"} (${fiyatFmt(e21)})`);
+  // 4) Üst trend: 1 saat EMA9/EMA21
+  const b60 = topla(m,60).map(x=>x.c);
+  if(b60.length >= 22){ const a=ema(b60,9), b=ema(b60,21);
+    ekle("Üst trend (1 saat EMA9/21)", a>b?1:a<b?-1:0, `EMA9 ${a>b?"yukarıda":"aşağıda"}`);
+  } else ekle("Üst trend (1 saat EMA9/21)", null, "Yeterli veri yok");
+  // 5) RSI (10/30 dk: 5 dk barlar, 60 dk: 15 dk barlar)
+  const bd = h>=60 ? 15 : 5, rb = topla(m,bd).slice(-120).map(x=>x.c), rs = rsiWilder(rb);
+  if(rs!==null) ekle(`RSI (${bd} dk)`, rs<30?1:rs>70?-1:0, `RSI ${fmt(rs,0)}${rs<30?", aşırı satım":rs>70?", aşırı alım":""}`);
+  else ekle(`RSI (${bd} dk)`, null, "Yeterli veri yok");
+  // 6) VWAP (24 saat)
+  const son24 = m.slice(-1440); let pv=0, vv=0;
+  for(const x of son24){ const tp=(x.h+x.l+x.c)/3; pv+=tp*x.v; vv+=x.v; }
+  if(vv>0){ const vw=pv/vv; ekle("VWAP (24 saat)", son>vw?1:son<vw?-1:0, `Fiyat VWAP'ın ${son>vw?"üstünde":"altında"} (${fiyatFmt(vw)})`); }
+  else ekle("VWAP (24 saat)", null, "Hacim verisi yok");
+  // 7) Birikim/Dağıtım: son tamamlanmış 15 dk bar
+  const lb = b15[b15.length-1];
+  if(lb && lb.h>lb.l){ const ad=((lb.c-lb.l)-(lb.h-lb.c))/(lb.h-lb.l);
+    ekle("Alış/satış baskısı (son 15 dk bar)", ad>0.1?1:ad<-0.1?-1:0, ad>0.1?"Kapanış barın üst kısmında":ad<-0.1?"Kapanış barın alt kısmında":"Kapanış ortada");
+  } else ekle("Alış/satış baskısı (son 15 dk bar)", null, "Bar yok");
+  // 8) Alıcı payı (sadece Binance verisinde var)
+  const sonH = m.slice(-h);
+  if(sonH.every(x=>x.tb!==null && isFinite(x.tb))){
+    const tv=sonH.reduce((s,x)=>s+x.v,0), tb=sonH.reduce((s,x)=>s+x.tb,0), p=tv>0?tb/tv:.5;
+    ekle(`Agresif alıcı payı (${h} dk)`, p>.55?1:p<.45?-1:0, `Piyasa alışları %${fmt(p*100,0)}`);
+  } else ekle(`Agresif alıcı payı (${h} dk)`, null, "Bu kaynakta yok (sadece Binance)");
+  // 9) Emir defteri
+  if(df) ekle("Emir defteri (ilk 20 kademe)", df.pay>.55?1:df.pay<.45?-1:0, `Alış tarafı %${fmt(df.pay*100,0)} (${df.kaynak})`);
+  else ekle("Emir defteri (ilk 20 kademe)", null, "Hiçbir kaynak cevap vermedi");
+  // 10) Fonlama oranı (ters)
+  if(fn) ekle("Fonlama oranı", fn.oran>0.0002?-1:fn.oran<-0.00005?1:0,
+      `%${fmt(fn.oran*100,4)} (${fn.kaynak})${fn.oran>0.0002?", longlar kalabalık":fn.oran<-0.00005?", shortlar kalabalık":", normal"}`);
+  else ekle("Fonlama oranı", null, "Hiçbir kaynak cevap vermedi");
+  // 11) Kardeş coin
+  const diger = c==="BTC"?"ETH":"BTC";
+  if(kardes && kardes.length>=16){ const k=kardes[kardes.length-1].c/kardes[kardes.length-16].c-1;
+    ekle(`${diger} yönü (15 dk)`, k>0?1:k<0?-1:0, `${diger} 15 dk ${yuzde(k)}`);
+  } else ekle(`${diger} yönü (15 dk)`, null, "Veri yok");
+  return oylar;
+}
+
+// ---------- ekran ----------
+function kirilimCiz(m){
+  const k = kirilim(m.map(x=>x.c));
+  const oran = Math.min(Math.abs(k.best)/K, 1), yuz = Math.round(Math.abs(k.best)/K*100);
+  const yukari = k.best > 0;
+  const renk = oran>=1 ? (yukari?"var(--short)":"var(--long)") : oran>=.7 ? "var(--uyari)" : "linear-gradient(90deg,#6f7cff,#4fd1ff)";
+  $("kirCubuk").style.width = (oran*100)+"%"; $("kirCubuk").style.background = renk;
+  const yon = yukari ? "yukarı" : "aşağı";
+  const rsiGerek = yukari ? `SHORT için RSI 85 üstü gerekli` : `LONG için RSI 15 altı gerekli`;
+  $("kirYazi").innerHTML = `Eşiğin <b>%${yuz}</b>'indesin. Son hareket ${yon}, ${fmt(Math.abs(k.best),1)}σ (eşik 2,5σ). RSI ${fmt(k.rsi,0)}: ${rsiGerek}.`;
+  $("kirDetay").textContent = `15 dk: ${fmt(k.z15,2)}σ · 30 dk: ${fmt(k.z30,2)}σ · oynaklık penceresi ${fmt(k.N/60,0)} saat${k.N<SAAT*60?" (bot 48 saat kullanır, sonuç biraz farklı olabilir)":""} · son mum ${saatYaz(m[m.length-1].t+60)}`;
+  const sert = Math.abs(k.best) >= K;
+  const rsiOk = (k.best<0 && k.rsi<RSI_E) || (k.best>0 && k.rsi>100-RSI_E);
+  if(sert && rsiOk){
+    const long = k.best < 0;
+    $("kirUyari").innerHTML = `<div class="uyari ${long?"long":"short"}">Bot kuralı sağlandı: 30 dk ${long?"LONG (YUKARI)":"SHORT (AŞAĞI)"}. Sert ${yon} hareketin tersi.</div>`;
+  } else if(sert){
+    $("kirUyari").innerHTML = `<div class="uyari" style="background:rgba(255,201,92,.12);border:1px solid rgba(255,201,92,.45);color:var(--uyari)">Sert hareket var ama RSI uygun değil, sinyal yok.</div>`;
+  } else $("kirUyari").innerHTML = "";
+  return k;
+}
+async function kirilimYenile(){
+  $("kirYazi").innerHTML = `<span class="yukleniyor">Hesaplanıyor…</span>`;
+  try{ const o = await mumlar(coin); kirilimCiz(o.mumlar); $("fiyat").textContent = fiyatFmt(o.mumlar[o.mumlar.length-1].c); }
+  catch(e){ $("kirYazi").textContent = "Fiyat verisi alınamadı. Binance, Coinbase, OKX ve Kraken cevap vermedi. VPN'i başka ülkeye alıp tekrar dene."; }
+}
+async function tahmin(h){
+  if(calisiyor) return; calisiyor = true; sonH = h;
+  document.querySelectorAll(".btn").forEach(b=>b.classList.toggle("aktif", +b.dataset.h===h));
+  $("sonucBaslik").textContent = `${coin} · ${h} dakikalık oylama tahmini`;
+  $("karar").className = "karar notr yukleniyor"; $("karar").textContent = "…";
+  $("kararAlt").textContent = "Canlı veri çekiliyor…";
+  try{
+    const diger = coin==="BTC"?"ETH":"BTC";
+    const [o, df, fn, kardes] = await Promise.all([mumlar(coin), defter(coin), fonlama(coin), sonMumlar(diger)]);
+    const m = o.mumlar, son = m[m.length-1].c;
+    $("fiyat").textContent = fiyatFmt(son);
+    kirilimCiz(m);
+    const oylar = oyla(m, h, kardes, df, fn, coin);
+    const gecerli = oylar.filter(x=>x.deger!==null), n = gecerli.length;
+    const S = gecerli.reduce((s,x)=>s+x.deger,0), esik = n>=8 ? 3 : 2;
+    const up = gecerli.filter(x=>x.deger>0).length, dn = gecerli.filter(x=>x.deger<0).length;
+    const karar = S>=esik ? "LONG" : S<=-esik ? "SHORT" : "BELİRSİZ";
+    $("karar").className = "karar " + (karar==="LONG"?"long":karar==="SHORT"?"short":"notr");
+    $("karar").textContent = karar;
+    const bitis = Math.floor(Date.now()/1000) + h*60;
+    $("kararAlt").innerHTML = `Skor <b>${S>0?"+":""}${S}</b> / ${n} oy (${up} yukarı, ${dn} aşağı). Karar için en az ±${esik} gerekli.<br>`
+      + `Fiyat ${fiyatFmt(son)} · bitiş ${saatYaz(bitis)} · veri: ${o.kaynak}`;
+    $("oylar").innerHTML = oylar.map(x=>{
+      const cls = x.deger===null?"yok":x.deger>0?"p":x.deger<0?"n":"z";
+      const yaz = x.deger===null?"yok":x.deger>0?"+1":x.deger<0?"−1":"0";
+      return `<div class="oy"><div class="orta"><div class="ad">${kacis(x.ad)}</div><div class="ac">${kacis(x.ac)}</div></div><div class="cip ${cls}">${yaz}</div></div>`;
+    }).join("");
+    $("ustBilgi").innerHTML = `${coin} · ${h} dk<br>${new Date().toLocaleTimeString("tr-TR",{hour:"2-digit",minute:"2-digit",second:"2-digit"})}`;
+  }catch(e){
+    $("karar").className = "karar notr"; $("karar").textContent = "HATA";
+    $("kararAlt").textContent = "Fiyat verisi alınamadı. Binance, Coinbase, OKX ve Kraken cevap vermedi. İnterneti ve VPN'i kontrol edip tekrar bas, olmazsa VPN'i başka ülkeye al.";
+  } finally { calisiyor = false; }
+}
+
+// ---------- olaylar ----------
+document.querySelectorAll(".btn").forEach(b=>b.addEventListener("click", ()=>tahmin(+b.dataset.h)));
+document.querySelectorAll("#seg button").forEach(b=>b.addEventListener("click", ()=>{
+  if(calisiyor) return;
+  coin = b.dataset.coin;
+  document.querySelectorAll("#seg button").forEach(x=>x.classList.toggle("secili", x===b));
+  $("karar").className="karar notr"; $("karar").textContent="—";
+  $("kararAlt").textContent = "10, 30 veya 60 dakikaya bas.";
+  $("oylar").textContent = "Bir süre seçince her oy burada görünür.";
+  sonH ? tahmin(sonH) : kirilimYenile();
+}));
+$("kirYenile").addEventListener("click", ()=>{ delete onbellek[coin]; kirilimYenile(); });
+$("haberYenile").addEventListener("click", haberler);
+kirilimYenile(); haberler();
+</script>
+</body>
+</html>
