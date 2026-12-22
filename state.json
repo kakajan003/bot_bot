@@ -1,1 +1,1 @@
-{"BTC": {"son": 1797961200, "kapali": 0, "bekleyen": [], "dogru": 0, "yanlis": 0, "sert": false}, "ETH": {"son": 1797961200, "kapali": 0, "bekleyen": [], "dogru": 0, "yanlis": 0, "sert": false}}
+{"BTC": {"son": 1797978480, "kapali": 1797980040, "bekleyen": [{"t": 1797978240, "fiyat": 49244.97, "yon": -1}], "dogru": 0, "yanlis": 0, "sert": true}, "ETH": {"son": 1797978480, "kapali": 1797980100, "bekleyen": [{"t": 1797978300, "fiyat": 1576.77, "yon": -1}], "dogru": 0, "yanlis": 0, "sert": true}}
