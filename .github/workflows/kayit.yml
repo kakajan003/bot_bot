@@ -1,0 +1,35 @@
+name: kayit
+on:
+  schedule:
+    - cron: "2-59/5 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [kayit.py, .github/workflows/kayit.yml]
+permissions:
+  contents: write
+concurrency:
+  group: kayit
+  cancel-in-progress: false
+jobs:
+  kayit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Veri dalini al
+        run: |
+          git fetch --depth 1 origin data
+          git worktree add --detach veri FETCH_HEAD
+      - name: Oylari kaydet
+        run: python kayit.py veri/kayit.csv
+      - name: Kaydi yukle
+        working-directory: veri
+        run: |
+          git config user.name "sinyal-kayit"
+          git config user.email "sinyal-bot@users.noreply.github.com"
+          git add kayit.csv
+          git diff --cached --quiet || (git commit -m "kayit" && git push origin HEAD:data)
